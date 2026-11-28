@@ -1,0 +1,23 @@
+[
+  {
+    "Author": "Attick, daemitus, Khayle; CN fork",
+    "Name": "XIV Combo (CN)",
+    "Punchline": "PvP, but in PvE! 国服修复版",
+    "Description": "将连击与互斥技能合并到单个按钮。/pcombo 打开菜单。\n国服修复版：修复打开设置窗口时报 UnsupportedLanguageException（language 值为 None）导致窗口无法绘制的问题。",
+    "Tags": [ "Combo", "XIVCombo", "pcombo" ],
+    "InternalName": "XIVComboV20261128",
+    "AssemblyVersion": "2.0.15.3",
+    "TestingAssemblyVersion": "2.0.15.3",
+    "RepoUrl": "https://github.com/spfantasy/XIVComboPlugin",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "DownloadLinkInstall": "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
+    "DownloadLinkTesting": "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
+    "DownloadLinkUpdate": "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
+    "IconUrl": ""
+  }]
