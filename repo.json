@@ -29,15 +29,15 @@
     "Author":  "Usagi; CN build",
     "Name":  "IINACT (CN)",
     "Punchline":  "A parsing plugin. 国服修复版",
-    "Description":  "在 ACT 风格环境中运行 FFXIV_ACT_Plugin。国服修复：cactbot 内存签名/结构体更新至 7.58、cnVersion 7.5、依赖改用官方 ACT 插件并以 Machina 国服 opcode 解析。",
+    "Description":  "在 ACT 风格环境中运行 FFXIV_ACT_Plugin。国服修复：cactbot 内存签名/结构体更新至 7.58、cnVersion 7.5；ACT 依赖走 NewMoe 国服 release。",
     "Tags":  [
                  "parsing",
                  "plugin",
                  "ACT"
              ],
     "InternalName":  "IINACT",
-    "AssemblyVersion":  "2.10.3.12",
-    "TestingAssemblyVersion":  "2.10.3.12",
+    "AssemblyVersion":  "2.10.3.13",
+    "TestingAssemblyVersion":  "2.10.3.13",
     "RepoUrl":  "https://github.com/spfantasy/IINACT",
     "ApplicableVersion":  "any",
     "DalamudApiLevel":  15,
@@ -46,9 +46,9 @@
     "IsTestingExclusive":  false,
     "DownloadCount":  0,
     "LastUpdate":  0,
-    "DownloadLinkInstall":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.12-cn2/IINACT.zip",
-    "DownloadLinkTesting":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.12-cn2/IINACT.zip",
-    "DownloadLinkUpdate":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.12-cn2/IINACT.zip",
+    "DownloadLinkInstall":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.13-cn/IINACT.zip",
+    "DownloadLinkTesting":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.13-cn/IINACT.zip",
+    "DownloadLinkUpdate":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.13-cn/IINACT.zip",
     "IconUrl":  ""
 }
 ]
