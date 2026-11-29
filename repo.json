@@ -20,4 +20,26 @@
     "DownloadLinkTesting": "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
     "DownloadLinkUpdate": "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
     "IconUrl": ""
+  },
+  {
+    "Author": "Usagi; CN build",
+    "Name": "IINACT (CN)",
+    "Punchline": "A parsing plugin. 国服修复版",
+    "Description": "在 ACT 风格环境中运行 FFXIV_ACT_Plugin，内置现代 .NET 版 OverlayPlugin 移植。国服修复：内存签名/结构体更新至 7.58、cnVersion 提升至 7.5。",
+    "Tags": ["parsing","plugin","ACT"],
+    "InternalName": "IINACT",
+    "AssemblyVersion": "2.10.3.12",
+    "TestingAssemblyVersion": "2.10.3.12",
+    "RepoUrl": "https://github.com/spfantasy/IINACT",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "DownloadLinkInstall": "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.12-cn/IINACT.zip",
+    "DownloadLinkTesting": "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.12-cn/IINACT.zip",
+    "DownloadLinkUpdate": "https://github.com/spfantasy/IINACT/releases/download/v2.10.3.12-cn/IINACT.zip",
+    "IconUrl": ""
   }]
