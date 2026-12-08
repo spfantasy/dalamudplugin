@@ -23,7 +23,7 @@
     "DownloadLinkInstall":  "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
     "DownloadLinkTesting":  "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
     "DownloadLinkUpdate":  "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.3-cn/XIVComboCN.zip",
-    "IconUrl":  ""
+    "IconUrl":  "https://static.meowrs.com/Plugins/XIVComboV20261128/icon.png"
 },
 {
     "Author":  "Usagi; CN build",
@@ -49,6 +49,6 @@
     "DownloadLinkInstall":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.4-cn/IINACT.zip",
     "DownloadLinkTesting":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.4-cn/IINACT.zip",
     "DownloadLinkUpdate":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.4-cn/IINACT.zip",
-    "IconUrl":  ""
+    "IconUrl":  "https://raw.githubusercontent.com/marzent/IINACT/master/images/icon.png"
 }
 ]
