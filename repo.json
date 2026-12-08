@@ -23,7 +23,7 @@
     "DownloadLinkInstall":  "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.4-cn/XIVComboCN.zip",
     "DownloadLinkTesting":  "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.4-cn/XIVComboCN.zip",
     "DownloadLinkUpdate":  "https://github.com/spfantasy/XIVComboPlugin/releases/download/2.0.15.4-cn/XIVComboCN.zip",
-    "IconUrl":  ""
+    "IconUrl":  "https://static.meowrs.com/Plugins/XIVComboV20261128/icon.png"
 },
 {
     "Author":  "Usagi; CN build",
