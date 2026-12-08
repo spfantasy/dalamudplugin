@@ -36,8 +36,8 @@
                  "ACT"
              ],
     "InternalName":  "IINACT",
-    "AssemblyVersion":  "2.10.4.1",
-    "TestingAssemblyVersion":  "2.10.4.1",
+    "AssemblyVersion":  "2.10.4.4",
+    "TestingAssemblyVersion":  "2.10.4.4",
     "RepoUrl":  "https://github.com/spfantasy/IINACT",
     "ApplicableVersion":  "any",
     "DalamudApiLevel":  15,
@@ -46,9 +46,9 @@
     "IsTestingExclusive":  false,
     "DownloadCount":  0,
     "LastUpdate":  0,
-    "DownloadLinkInstall":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.1-cn/IINACT.zip",
-    "DownloadLinkTesting":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.1-cn/IINACT.zip",
-    "DownloadLinkUpdate":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.1-cn/IINACT.zip",
+    "DownloadLinkInstall":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.4-cn/IINACT.zip",
+    "DownloadLinkTesting":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.4-cn/IINACT.zip",
+    "DownloadLinkUpdate":  "https://github.com/spfantasy/IINACT/releases/download/v2.10.4.4-cn/IINACT.zip",
     "IconUrl":  ""
 }
 ]
